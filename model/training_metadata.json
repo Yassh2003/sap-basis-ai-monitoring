@@ -1,0 +1,37 @@
+{
+  "last_training_time": "2026-02-07 20:13:20",
+  "last_training_rows": 600,
+  "total_trainings": 2,
+  "model_accuracy": {
+    "CPU": {
+      "MAE": 13.44,
+      "RMSE": 16.07,
+      "MAPE": 25.21
+    },
+    "Memory": {
+      "MAE": 9.3,
+      "RMSE": 11.49,
+      "MAPE": 14.94
+    },
+    "Disk": {
+      "MAE": 8.5,
+      "RMSE": 10.78,
+      "MAPE": 12.15
+    },
+    "Response_Time": {
+      "MAE": 0.55,
+      "RMSE": 0.65,
+      "MAPE": 49.24
+    },
+    "Busy_WP": {
+      "MAE": 17.23,
+      "RMSE": 20.62,
+      "MAPE": 42.33
+    },
+    "Failed_Jobs": {
+      "MAE": 0.67,
+      "RMSE": 0.94,
+      "MAPE": 79.06
+    }
+  }
+}
